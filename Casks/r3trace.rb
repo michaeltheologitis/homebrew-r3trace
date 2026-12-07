@@ -1,6 +1,6 @@
 cask "r3trace" do
-  version "0.6.64"
-  sha256 "c1268770dc4794f5074a3c13fe6d8b203c0c49cdab3425740990f2d87753f315"
+  version "0.6.65"
+  sha256 "fbf33b4b90fec3b932833a3461799a711593e55f1d3389c7285425290b8dd6e4"
 
   url "https://github.com/michaeltheologitis/r3trace/releases/download/v#{version}/R3Trace.dmg"
   name "R3Trace"
